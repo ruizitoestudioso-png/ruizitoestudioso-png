@@ -1,6 +1,6 @@
 # Hi there 👋
 
-**Electronics Engineer · Universidad del Valle** — Cali, Colombia 🇨🇴
+**Electronics Engineer · Universidad del Valle** — Cali, Colombia
 
 <p align="center"><img src="github-metrics.svg" alt="GitHub metrics" /></p>
 
