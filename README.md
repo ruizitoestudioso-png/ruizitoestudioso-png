@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi you 
 
 **Electronics Engineer · Universidad del Valle** — Cali, Colombia
 
