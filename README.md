@@ -2,6 +2,8 @@
 
 **Electronics Engineer · Universidad del Valle** — Cali, Colombia 🇨🇴
 
+<p align="center"><img src="github-metrics.svg" alt="GitHub metrics" /></p>
+
 I build web apps for local businesses through my agency **[Calilink](https://calilink.com.co)**, and I like working where software meets hardware: circuits, FPGAs, microcontrollers and CAD.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
